@@ -12,10 +12,16 @@ that arrive before they are tickets (findings and `/flow:triage`), and the
 
 ## Install
 
+```sh
+claude plugin marketplace add weekendgoals/ticket-flow
+claude plugin install flow@ticket-flow
 ```
-/plugin marketplace add ~/projects/ticket-flow
-/plugin install flow@ticket-flow
-```
+
+Inside a session, the same is `/plugin marketplace add weekendgoals/ticket-flow`
+then `/plugin install flow@ticket-flow`. `claude plugin marketplace update
+ticket-flow` picks up what is merged to `main`. To try a branch, add the
+marketplace from a local checkout instead (`claude plugin marketplace add
+~/projects/ticket-flow`).
 
 You also need the GitHub CLI, signed in: `gh auth login`. Then, once per
 repository:
